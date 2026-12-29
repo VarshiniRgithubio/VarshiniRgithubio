@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Varshini R, AI and Full Stack Engineer. I build AI agents that know when to say I don't know.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10233f"/><stop offset="1" stop-color="#0b3b46"/></linearGradient>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.flow{stroke-dasharray:6 8;animation:f 1.6s linear infinite}
+@keyframes f{to{stroke-dashoffset:-28}}
+@media (prefers-reduced-motion:reduce){.flow{animation:none}}
+</style>
+</defs>
+<rect width="1000" height="260" rx="18" fill="url(#bg)"/>
+<text x="48" y="98" font-size="46" font-weight="700" fill="#ffffff">Varshini R</text>
+<text x="48" y="136" font-size="21" fill="#9fe3d6">AI and Full Stack Engineer</text>
+<text x="48" y="186" font-size="18" fill="#dbe7f3">I build AI agents and RAG apps that</text>
+<text x="48" y="211" font-size="18" fill="#dbe7f3">say "I don't know" instead of guessing.</text>
+<g fill="none" stroke="#5fd0bd" stroke-width="2">
+<path class="flow" d="M610 130H660"/><path class="flow" d="M770 130H803"/>
+<path class="flow" d="M843 113V78H880"/><path class="flow" d="M843 147V182H880" stroke="#ffbf69"/>
+</g>
+<g font-size="15" text-anchor="middle" fill="#ffffff">
+<rect x="510" y="108" width="100" height="44" rx="10" fill="#1c3d63"/><text x="560" y="135">Question</text>
+<rect x="660" y="108" width="110" height="44" rx="10" fill="#1c3d63"/><text x="715" y="135">Find facts</text>
+<circle cx="828" cy="130" r="25" fill="#0b2a3c" stroke="#5fd0bd" stroke-width="2"/><text x="828" y="135" font-size="14">Sure?</text>
+<rect x="880" y="56" width="88" height="44" rx="10" fill="#1d7a6b"/><text x="924" y="83">Answer</text>
+<rect x="880" y="160" width="88" height="44" rx="10" fill="#9a5b12"/><text x="924" y="187">Refuse</text>
+</g>
+</svg>
