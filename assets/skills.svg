@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 510" role="img" aria-label="20+ AI agents deployed. 4 people to 1 for one task. 93% leaf disease validation accuracy. CGPA 9.0. Skills. AI: LLM agents, RAG, Evals, LangChain, Claude API, n8n. Backend: Python, FastAPI, Node.js, REST APIs, Webhooks. Frontend: TypeScript, React, Next.js. Data: PostgreSQL, MongoDB, Qdrant, Pandas. Cloud: AWS, GCP, Docker (basic), GitHub Actions, pytest.">
+<defs><linearGradient id="s"><stop offset="0" stop-color="#7a3b7c"/><stop offset=".55" stop-color="#c95f72"/><stop offset="1" stop-color="#a8542c"/></linearGradient><clipPath id="r"><rect width="1000" height="510" rx="20"/></clipPath>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;text-anchor:middle}
+.n{font-size:50px;font-weight:800;fill:#fff}.l{font-size:20px;fill:#ffe3cf}.t{font-size:22px;font-weight:800;text-anchor:start}
+.c{animation:h 6s ease-in-out infinite}.c text{font-size:22px;font-weight:600;fill:#0b1230}@keyframes h{0%,12%,100%{transform:none}5%{transform:translateY(-7px)}}
+.c:nth-child(3){animation-delay:.15s}.c:nth-child(4){animation-delay:.3s}.c:nth-child(5){animation-delay:.45s}.c:nth-child(6){animation-delay:.6s}.c:nth-child(7){animation-delay:.75s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs>
+<g clip-path="url(#r)"><rect width="1000" height="510" fill="#0e1738"/><rect width="1000" height="164" fill="url(#s)"/>
+<text x="130" y="96" class="n">20+</text><text x="130" y="130" class="l">AI agents deployed</text>
+<text x="377" y="96" class="n">4 to 1</text><text x="377" y="130" class="l">people for one task</text>
+<text x="624" y="96" class="n">93%</text><text x="624" y="130" class="l">leaf disease accuracy</text>
+<text x="871" y="96" class="n">9.0</text><text x="871" y="130" class="l">CGPA, B.E. in AI</text>
+<g transform="translate(0 196)" fill="#6ff0d8"><text x="44" y="29" class="t">AI</text>
+<g class="c"><rect x="164" width="158" height="44" rx="22"/><text x="243" y="30">LLM agents</text></g>
+<g class="c"><rect x="334" width="85" height="44" rx="22"/><text x="376" y="30">RAG</text></g>
+<g class="c"><rect x="431" width="93" height="44" rx="22"/><text x="477" y="30">Evals</text></g>
+<g class="c"><rect x="536" width="150" height="44" rx="22"/><text x="611" y="30">LangChain</text></g>
+<g class="c"><rect x="698" width="151" height="44" rx="22"/><text x="773" y="30">Claude API</text></g>
+<g class="c"><rect x="861" width="75" height="44" rx="22"/><text x="898" y="30">n8n</text></g></g>
+<g transform="translate(0 256)" fill="#ffbf69"><text x="44" y="29" class="t">Backend</text>
+<g class="c"><rect x="164" width="111" height="44" rx="22"/><text x="219" y="30">Python</text></g>
+<g class="c"><rect x="287" width="118" height="44" rx="22"/><text x="346" y="30">FastAPI</text></g>
+<g class="c"><rect x="417" width="115" height="44" rx="22"/><text x="474" y="30">Node.js</text></g>
+<g class="c"><rect x="544" width="149" height="44" rx="22"/><text x="618" y="30">REST APIs</text></g>
+<g class="c"><rect x="705" width="147" height="44" rx="22"/><text x="778" y="30">Webhooks</text></g></g>
+<g transform="translate(0 316)" fill="#c7a7ff"><text x="44" y="29" class="t">Frontend</text>
+<g class="c"><rect x="164" width="148" height="44" rx="22"/><text x="238" y="30">TypeScript</text></g>
+<g class="c"><rect x="324" width="96" height="44" rx="22"/><text x="372" y="30">React</text></g>
+<g class="c"><rect x="432" width="108" height="44" rx="22"/><text x="486" y="30">Next.js</text></g></g>
+<g transform="translate(0 376)" fill="#8fc4ff"><text x="44" y="29" class="t">Data</text>
+<g class="c"><rect x="164" width="163" height="44" rx="22"/><text x="245" y="30">PostgreSQL</text></g>
+<g class="c"><rect x="339" width="140" height="44" rx="22"/><text x="409" y="30">MongoDB</text></g>
+<g class="c"><rect x="491" width="108" height="44" rx="22"/><text x="545" y="30">Qdrant</text></g>
+<g class="c"><rect x="611" width="114" height="44" rx="22"/><text x="668" y="30">Pandas</text></g></g>
+<g transform="translate(0 436)" fill="#ff9d8a"><text x="44" y="29" class="t">Cloud</text>
+<g class="c"><rect x="164" width="86" height="44" rx="22"/><text x="207" y="30">AWS</text></g>
+<g class="c"><rect x="262" width="84" height="44" rx="22"/><text x="304" y="30">GCP</text></g>
+<g class="c"><rect x="358" width="188" height="44" rx="22"/><text x="452" y="30">Docker (basic)</text></g>
+<g class="c"><rect x="558" width="195" height="44" rx="22"/><text x="655" y="30">GitHub Actions</text></g>
+<g class="c"><rect x="765" width="101" height="44" rx="22"/><text x="815" y="30">pytest</text></g></g>
+</g></svg>
