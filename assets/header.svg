@@ -1,27 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Varshini R, AI and Full Stack Engineer. I build AI agents that know when to say I don't know.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" role="img" aria-label="Short looping animation. A farmer in a night field asks a small robot about sick silkworms. The robot searches the manuals, says it is not sure and to ask an officer. The sun rises over the name Varshini R, AI and Full Stack Engineer.">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10233f"/><stop offset="1" stop-color="#0b3b46"/></linearGradient>
+<linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070b24"/><stop offset=".6" stop-color="#1b2a5c"/><stop offset="1" stop-color="#3c4a86"/></linearGradient>
+<linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#31457f"/><stop offset=".45" stop-color="#c95f72"/><stop offset="1" stop-color="#ffd08a"/></linearGradient>
+<radialGradient id="g"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".9"/><stop offset="1" stop-color="#ffc65c" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="1000" height="440" rx="16"/></clipPath>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
-.flow{stroke-dasharray:6 8;animation:f 1.6s linear infinite}
-@keyframes f{to{stroke-dashoffset:-28}}
-@media (prefers-reduced-motion:reduce){.flow{animation:none}}
+.a{animation-duration:20s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+.dawn{opacity:0;animation-name:dawn}@keyframes dawn{0%,66%{opacity:0}78%,95%{opacity:1}100%{opacity:0}}
+.moon{animation-name:moon}@keyframes moon{0%{transform:translate(0,0)}66%{transform:translate(115px,10px)}78%,95%{transform:translate(125px,200px)}95.1%{transform:translate(0,-120px)}100%{transform:none}}
+.sun{transform:translateY(230px);animation-name:sun}@keyframes sun{0%,64%{transform:translateY(230px)}84%,95%{transform:none}100%{transform:translateY(230px)}}
+.far{animation-name:far}@keyframes far{0%{transform:none}95%{transform:translateX(-50px)}100%{transform:none}}
+.near{animation-name:near}@keyframes near{0%{transform:none}95%{transform:translateX(-26px)}100%{transform:none}}
+.t1{animation-name:t1}@keyframes t1{0%{opacity:0;transform:translateY(14px)}4%,16%{opacity:1;transform:none}20%,100%{opacity:0;transform:none}}
+.bot{transform:translate(620px,-60px);animation-name:bot}@keyframes bot{0%,15%{transform:translate(620px,-60px)}25%,70%{transform:none}82%,95%{transform:translate(350px,52px)}100%{transform:translate(620px,-60px)}}
+.b1{opacity:0;animation-name:b1}@keyframes b1{0%,25%{opacity:0;transform:translateY(8px)}27%,41%{opacity:1;transform:none}43%,100%{opacity:0;transform:none}}
+.pg{opacity:0;animation-name:pg}@keyframes pg{0%,42%{opacity:0}45%,54%{opacity:1}56%,100%{opacity:0}}
+.b2{opacity:0;animation-name:b2}@keyframes b2{0%,55%{opacity:0;transform:translateY(8px)}57%,70%{opacity:1;transform:none}72%,100%{opacity:0;transform:none}}
+.t2{opacity:0;animation-name:t2}@keyframes t2{0%,76%{opacity:0;transform:translateY(16px)}83%,95%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}
+.bob{animation:bob 2.4s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(-9px)}}
+.tw{animation:tw 2.2s ease-in-out infinite alternate}@keyframes tw{to{opacity:.25}}
+.orb{transform-origin:470px 205px;animation:orb 5s linear infinite}@keyframes orb{to{transform:rotate(360deg)}}
+.lamp{animation:tw 1.3s ease-in-out infinite alternate}
+.blink{transform-origin:470px 196px;animation:bl 4s infinite}@keyframes bl{0%,94%,100%{transform:none}97%{transform:scaleY(.1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.dawn,.t2{opacity:1}.t1{opacity:0}.sun{transform:none}.bot{transform:translate(350px,52px)}.moon{opacity:0}}
 </style>
 </defs>
-<rect width="1000" height="260" rx="18" fill="url(#bg)"/>
-<text x="48" y="98" font-size="46" font-weight="700" fill="#ffffff">Varshini R</text>
-<text x="48" y="136" font-size="21" fill="#9fe3d6">AI and Full Stack Engineer</text>
-<text x="48" y="186" font-size="18" fill="#dbe7f3">I build AI agents and RAG apps that</text>
-<text x="48" y="211" font-size="18" fill="#dbe7f3">say "I don't know" instead of guessing.</text>
-<g fill="none" stroke="#5fd0bd" stroke-width="2">
-<path class="flow" d="M610 130H660"/><path class="flow" d="M770 130H803"/>
-<path class="flow" d="M843 113V78H880"/><path class="flow" d="M843 147V182H880" stroke="#ffbf69"/>
-</g>
-<g font-size="15" text-anchor="middle" fill="#ffffff">
-<rect x="510" y="108" width="100" height="44" rx="10" fill="#1c3d63"/><text x="560" y="135">Question</text>
-<rect x="660" y="108" width="110" height="44" rx="10" fill="#1c3d63"/><text x="715" y="135">Find facts</text>
-<circle cx="828" cy="130" r="25" fill="#0b2a3c" stroke="#5fd0bd" stroke-width="2"/><text x="828" y="135" font-size="14">Sure?</text>
-<rect x="880" y="56" width="88" height="44" rx="10" fill="#1d7a6b"/><text x="924" y="83">Answer</text>
-<rect x="880" y="160" width="88" height="44" rx="10" fill="#9a5b12"/><text x="924" y="187">Refuse</text>
+<g clip-path="url(#c)">
+<rect width="1000" height="440" fill="url(#n)"/>
+<g fill="#fff"><g class="tw"><circle cx="90" cy="84" r="1.8"/><circle cx="330" cy="70" r="1.6"/><circle cx="612" cy="98" r="2"/><circle cx="880" cy="150" r="1.7"/><circle cx="455" cy="120" r="1.4"/></g><circle cx="200" cy="130" r="1.5"/><circle cx="540" cy="62" r="1.5"/><circle cx="720" cy="70" r="1.6"/><circle cx="950" cy="80" r="1.4"/><circle cx="50" cy="180" r="1.4"/><circle cx="265" cy="190" r="1.2"/></g>
+<g class="a moon"><circle cx="800" cy="112" r="34" fill="#f4efd7"/><circle cx="814" cy="104" r="30" fill="#141f4b"/></g>
+<rect class="a dawn" width="1000" height="440" fill="url(#d)"/>
+<g class="a sun"><circle cx="500" cy="262" r="130" fill="url(#g)"/><circle cx="500" cy="262" r="52" fill="#fff1c4"/></g>
+<g class="a far"><path d="M0 300C130 230 230 262 340 282S560 218 690 270S900 236 1060 288V440H0Z" fill="#26336b"/></g>
+<g class="a near"><path d="M0 330C180 292 380 330 560 318S860 296 1040 326V440H0Z" fill="#13234a"/>
+<path d="M36 322l46-34 46 34v44H36z" fill="#0c1734"/><rect x="72" y="334" width="20" height="18" fill="#ffc65c" class="lamp"/></g>
+<path d="M0 362Q500 340 1000 362V440H0Z" fill="#0a1a2e"/>
+<g stroke="#1f5a4c" stroke-width="5" stroke-linecap="round" fill="none"><path d="M330 384v-26m0 10l-11-9m11 5l11-9M392 388v-26m0 10l-11-9m11 5l11-9M640 388v-26m0 10l-11-9m11 5l11-9M702 384v-26m0 10l-11-9m11 5l11-9M880 384v-26m0 10l-11-9m11 5l11-9M942 382v-26m0 10l-11-9m11 5l11-9"/></g>
+<g><circle cx="262" cy="330" r="62" fill="url(#g)" class="lamp"/>
+<path d="M206 380v-52q0-22 20-22t20 22v52z" fill="#c8553d"/><path d="M206 350h40v30h-40z" fill="#efe6d2"/><path d="M243 320l18 12" stroke="#8a5a3c" stroke-width="7" stroke-linecap="round"/><circle cx="226" cy="291" r="14" fill="#8a5a3c"/><path d="M210 288q2-19 17-18t16 17q-16-7-33 1z" fill="#f6f1e4"/><rect x="256" y="332" width="13" height="19" rx="3" fill="#ffd873" stroke="#5b4630" stroke-width="2"/></g>
+<g class="a bot"><g class="bob">
+<g class="a pg"><g class="orb" fill="#fdfaf0" stroke="#9fb3d9"><path d="M452 112h36v44h-36zM540 190h36v44h-36zM364 190h36v44h-36z"/><path d="M459 124h22m-22 9h22m-22 9h14M547 202h22m-22 9h22m-22 9h14M371 202h22m-22 9h22m-22 9h14" stroke="#6d7fa8" stroke-width="2"/></g></g>
+<path d="M470 158v-14" stroke="#cfe0ff" stroke-width="4"/><circle cx="470" cy="140" r="6" fill="#ffbf69" class="lamp"/>
+<rect x="430" y="158" width="80" height="66" rx="24" fill="#eaf2ff"/><rect x="440" y="174" width="60" height="38" rx="17" fill="#12284f"/>
+<g class="blink" fill="#6ff0d8"><circle cx="457" cy="193" r="6"/><circle cx="483" cy="193" r="6"/></g>
+<path d="M446 230h48l-7 34q-17 10-34 0z" fill="#b9ccf0"/><path d="M440 236q-16 6-14 22M500 236q16-4 20-20" stroke="#b9ccf0" stroke-width="8" stroke-linecap="round" fill="none"/>
+<path d="M461 272l9 20 9-20z" fill="#6ff0d8" class="lamp"/></g></g>
+<g class="a b1"><path d="M150 176h250q14 0 14 14v44q0 14-14 14H262l-22 20 2-20h-92q-14 0-14-14v-44q0-14 14-14z" fill="#fff"/><text x="158" y="206" font-size="19" fill="#17223f">My silkworms look sick.</text><text x="158" y="232" font-size="19" fill="#17223f">What should I do?</text></g>
+<g class="a pg"><text x="470" y="332" font-size="19" text-anchor="middle" fill="#dfe9ff">Searching the manuals...</text></g>
+<g class="a b2"><path d="M566 128h290q14 0 14 14v66q0 14-14 14H566q-14 0-14-14v-12l-24-4 24-14v-36q0-14 14-14z" fill="#fff"/><text x="572" y="160" font-size="20" font-weight="700" fill="#17223f">I am not sure.</text><text x="572" y="184" font-size="18" fill="#17223f">A wrong answer can cost you.</text><text x="572" y="208" font-size="18" fill="#17223f">Please ask the silk officer.</text></g>
+<g class="a t1" text-anchor="middle"><text x="500" y="196" font-size="76" font-weight="800" fill="#fff">Varshini R</text><text x="500" y="238" font-size="25" fill="#a9f0e0">AI and Full Stack Engineer</text></g>
+<g class="a t2" text-anchor="middle"><text x="500" y="128" font-size="64" font-weight="800" fill="#fff">Varshini R</text><text x="500" y="166" font-size="23" fill="#fff">I build AI that knows when to say "I don't know"</text></g>
+<path d="M0 0h1000v34H0zM0 406h1000v34H0z" fill="#000"/>
 </g>
 </svg>
