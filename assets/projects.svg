@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 624" role="img" aria-label="Four projects. Resham Mitra: farming answers that stay honest. BrandDraft: seven AI writing tools. Image assistant: sees a photo and speaks. AI for Agriculture: finds disease from a leaf, 93% validation accuracy.">
+<defs><clipPath id="k"><rect width="488" height="300" rx="20"/></clipPath>
+<g id="p"><rect x="212" y="42" width="64" height="86" rx="7" fill="#fff"/><path d="M222 76h44m-44 13h44m-44 13h28" stroke="#9aa8c7" stroke-width="4" stroke-linecap="round"/></g>
+<rect id="q" x="212" y="42" width="64" height="20" rx="7"/>
+<path id="b" d="M0 206h488v94H0z" fill="#070b1e" opacity=".78"/>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.h{font-size:30px;font-weight:800;fill:#fff}.s{font-size:20px;fill:#cfdcf5}
+.bob{animation:b 2.2s ease-in-out infinite alternate}@keyframes b{to{transform:translateY(-10px)}}
+.tw{animation:t 1.2s ease-in-out infinite alternate}@keyframes t{to{opacity:.3}}
+.pop{transform-origin:360px 90px;animation:p 4s ease-in-out infinite}@keyframes p{0%,12%{transform:scale(0)}20%,88%{transform:none}96%,100%{transform:scale(0)}}
+.worm{animation:w 2.6s ease-in-out infinite alternate}@keyframes w{to{transform:translate(-14px,5px)}}
+.deal{animation:d 5s ease-out infinite both}@keyframes d{0%{transform:translateY(190px)}14%,86%{transform:none}100%{transform:translateY(190px)}}
+.scan{animation:s 2.6s ease-in-out infinite alternate}@keyframes s{to{transform:translateY(123px)}}
+.w1,.w2,.w3{animation:v 1.5s infinite}.w2{animation-delay:.2s}.w3{animation-delay:.4s}@keyframes v{0%,100%{opacity:.15}40%{opacity:1}}
+.lens{animation:l 5s ease-in-out infinite}@keyframes l{0%,100%{transform:none}50%{transform:translate(74px,-8px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs>
+<g clip-path="url(#k)"><rect width="488" height="300" fill="#1b2a5c"/><circle cx="380" cy="60" r="190" fill="#4f6bd8" opacity=".35"/>
+<g transform="translate(250 28)"><g class="bob"><path d="M40 14V2" stroke="#cfe0ff" stroke-width="4"/><circle cx="40" cy="0" r="6" fill="#ffbf69" class="tw"/><rect y="14" width="80" height="66" rx="24" fill="#eaf2ff"/><rect x="10" y="30" width="60" height="38" rx="17" fill="#12284f"/><circle cx="27" cy="49" r="6" fill="#6ff0d8"/><circle cx="53" cy="49" r="6" fill="#6ff0d8"/><path d="M16 86h48l-7 34q-17 10-34 0z" fill="#b9ccf0"/></g></g>
+<g class="pop"><path d="M356 24h92q12 0 12 12v36q0 12-12 12h-80l-20 14v-62q0-12 8-12z" fill="#fff"/><text x="403" y="62" font-size="22" font-weight="700" text-anchor="middle" fill="#17223f">Sure?</text></g>
+<path d="M30 178C60 96 150 82 214 118C190 176 110 206 30 178Z" fill="#3f9d68"/><path d="M34 176Q110 150 206 120" stroke="#2c7a4e" stroke-width="4" fill="none"/>
+<g class="worm" fill="#f7f1dc"><circle cx="86" cy="130" r="13"/><circle cx="104" cy="122" r="14"/><circle cx="124" cy="117" r="15"/><circle cx="145" cy="114" r="15"/><circle cx="166" cy="113" r="16"/><circle cx="171" cy="109" r="2.6" fill="#17223f"/></g>
+<use href="#b"/><text x="24" y="246" class="h">Resham Mitra</text><text x="24" y="278" class="s">Farming answers that stay honest</text></g>
+<g transform="translate(512 0)"><g clip-path="url(#k)"><rect width="488" height="300" fill="#5b2a6e"/><circle cx="380" cy="60" r="190" fill="#e0637c" opacity=".35"/>
+<g transform="rotate(-42 244 330)"><g class="deal"><use href="#p"/><use href="#q" fill="#ffd873"/></g></g>
+<g transform="rotate(-28 244 330)"><g class="deal" style="animation-delay:.18s"><use href="#p"/><use href="#q" fill="#6ff0d8"/></g></g>
+<g transform="rotate(-14 244 330)"><g class="deal" style="animation-delay:.36s"><use href="#p"/><use href="#q" fill="#ff9d8a"/></g></g>
+<g class="deal" style="animation-delay:.54s"><use href="#p"/><use href="#q" fill="#a9c4ff"/></g>
+<g transform="rotate(14 244 330)"><g class="deal" style="animation-delay:.72s"><use href="#p"/><use href="#q" fill="#ffbf69"/></g></g>
+<g transform="rotate(28 244 330)"><g class="deal" style="animation-delay:.9s"><use href="#p"/><use href="#q" fill="#c7a7ff"/></g></g>
+<g transform="rotate(42 244 330)"><g class="deal" style="animation-delay:1.08s"><use href="#p"/><use href="#q" fill="#9be08c"/></g></g>
+<use href="#b"/><text x="24" y="246" class="h">BrandDraft</text><text x="24" y="278" class="s">Seven AI writing tools in one place</text></g></g>
+<g transform="translate(0 324)"><g clip-path="url(#k)"><rect width="488" height="300" fill="#0f4c5c"/><circle cx="380" cy="60" r="190" fill="#35b6a4" opacity=".35"/>
+<g transform="translate(92 26)"><rect width="200" height="150" rx="12" fill="#fff"/><rect x="10" y="10" width="180" height="130" rx="6" fill="#8fd0ff"/><circle cx="148" cy="44" r="17" fill="#ffd873"/><path d="M10 140V104l48-44 40 38 26-20 66 48v14z" fill="#3f9d68"/><rect class="scan" x="10" y="10" width="180" height="7" fill="#ff5f7a"/></g>
+<g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"><path class="w1" d="M328 78q16 23 0 46"/><path class="w2" d="M354 62q28 39 0 78"/><path class="w3" d="M380 46q40 55 0 110"/></g>
+<use href="#b"/><text x="24" y="246" class="h">Image assistant</text><text x="24" y="278" class="s">Sees a photo, answers out loud</text></g></g>
+<g transform="translate(512 324)"><g clip-path="url(#k)"><rect width="488" height="300" fill="#24503a"/><circle cx="380" cy="60" r="190" fill="#c9b04a" opacity=".35"/>
+<path d="M70 180C70 70 200 24 330 40C330 150 220 214 70 180Z" fill="#5cc27a"/><path d="M74 178Q190 140 322 46M150 156l-4-56M206 128l2-60M176 144l64 14M232 112l56 4" stroke="#2f8a50" stroke-width="5" fill="none" stroke-linecap="round"/><g fill="#a2562f"><circle cx="190" cy="92" r="11"/><circle cx="214" cy="104" r="7"/><circle cx="262" cy="86" r="9"/></g>
+<g class="lens"><circle cx="190" cy="96" r="40" fill="#fff" opacity=".28"/><circle cx="190" cy="96" r="40" fill="none" stroke="#fff" stroke-width="8"/><path d="M219 125l32 32" stroke="#fff" stroke-width="12" stroke-linecap="round"/></g>
+<rect x="356" y="58" width="106" height="60" rx="16" fill="#fff"/><text x="409" y="100" font-size="34" font-weight="800" text-anchor="middle" fill="#1d7a45">93%</text>
+<use href="#b"/><text x="24" y="246" class="h">AI for Agriculture</text><text x="24" y="278" class="s">Finds disease from a leaf photo</text></g></g>
+</svg>
